@@ -1,0 +1,59 @@
+body {
+    background-color: #1a1a2e;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: #00ff88;
+    margin-top: 30px;
+}
+
+.score-board {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    font-size: 18px;
+}
+
+.game-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+canvas {
+    background-color: #16213e;
+    border: 3px solid #00ff88;
+}
+
+.controls {
+    margin-top: 20px;
+}
+
+button {
+    background-color: #00ff88;
+    color: #1a1a2e;
+    border: none;
+    padding: 12px 25px;
+    margin: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #00cc70;
+}
+
+#game-status {
+    font-size: 18px;
+    margin-top: 15px;
+}
+
+.instructions {
+    color: #aaaaaa;
+    font-size: 14px;
+}
